@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+.active{
+    color: purple;
+    font-weight: 500;
+}
+.notActive{
+    color: black;
+}

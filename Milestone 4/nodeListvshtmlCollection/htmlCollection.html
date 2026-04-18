@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <p>Paragraph 1</p>
+  <p>Paragraph 2</p>
+
+  <script>
+    // HTMLCollection example
+    const paragraphs = document.getElementsByTagName("p");
+
+    // This will FAIL
+    [...paragraphs].forEach(p => p.style.color = "red");
+
+    // Add new element to test live update
+    const newP = document.createElement("p");
+    newP.textContent = "Paragraph 3";
+    document.body.appendChild(newP);
+
+    console.log("HTMLCollection length:", paragraphs.length); // Now 3
+  </script>
+</body>
+</html>

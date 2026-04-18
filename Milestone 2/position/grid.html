@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            grid-template-rows: repeat(6, 200px);
+            gap: 10px;
+        }
+
+        img{
+            width: 100%;
+            height: 100%;
+        }
+        .box1{
+            grid-column: span 6;
+            grid-row: span 2;
+
+        }
+        .box2{
+            grid-row: span 2;
+            grid-column: span 2;
+
+        }
+
+        .box3{
+            grid-row: span 1;
+            grid-column: span 2;
+
+        }
+
+
+    @media screen and (max-width: 516px){
+        .container{
+            display: flex;
+            flex-direction: column;
+        }
+
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1"><img src="image/A.avif" alt=""></div>
+        <div class="box2"><img src="image/B.jpg" alt=""></div>
+        <div class="box2"><img src="image/C.avif" alt=""></div>
+        <div class="box3"><img src="image/D.avif" alt=""></div>
+        <div class="box3"><img src="image/E.avif" alt=""></div>
+        <div class="box1"><img src="image/F.jpg" alt=""></div>
+    </div>
+</body>
+</html>

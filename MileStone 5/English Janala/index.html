@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Daisy & Tailwind -->
+
+        <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <title>English Janala</title>
+
+    <!-- font awsome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     
+    <!-- fonts -->
+            <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+
+    </head>
+<body>
+    <header>
+         <div class="navbar bg-[#eef7ff]">
+        <div class="navbar-start">
+            <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+            </div>
+             <!-- <ul class="menu menu-horizontal px-1 flex gap-3 md:hidden">
+                <li class="btn btn-primary btn-outline"><a href=""><i class="fa-solid fa-circle-question"></i>FAQ</a></li>
+                <li class="btn btn-primary btn-outline"><a href=""><i class="fa-solid fa-graduation-cap"></i>Learn</a></li>
+                <li class="btn btn-primary btn-outline"><a href=""><i class="fa-solid fa-arrow-right-from-bracket"></i>Log Out</a></li>
+            </ul> -->
+            </div>
+            <a class="btn btn-ghost text-xl"><span class="text-2xl font-bold">English</span><img src="assets/logo.png" alt=""><span class="bangla font-semibold text-2xl">জানালা</span></a>
+        </div>
+        <div class="navbar-end hidden lg:flex ">
+            <ul class="menu menu-horizontal px-1 flex gap-3">
+                <li class="btn btn-primary btn-outline"><a href=""><i class="fa-solid fa-circle-question"></i>FAQ</a></li>
+                <li class="btn btn-primary btn-outline"><a href=""><i class="fa-solid fa-graduation-cap"></i>Learn</a></li>
+                <li class="btn btn-primary btn-outline"><a href=""><i class="fa-solid fa-arrow-right-from-bracket"></i>Log Out</a></li>
+            </ul>
+        </div>
+        
+        </div>
+    </header>
+    <section class="flex md:flex-row flex-col justify-between items-center w-[95%] mx-auto my-12">
+       <div>
+         <h2 class="text-5xl font-semibold mb-4"><span class="text-[#00BCFF]">English </span>is easy</h2>
+        <p class="bangla max-w-115 ">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ</p>
+        <div class="flex flex-col">
+            <input type="email" name="" placeholder="Enter your email" id="" class="input mt-3">
+        <input type="password" name="" placeholder="Enter your password" id="" class="input mt-3">
+        <input type="submit" value="Log In" class="btn btn-primary mt-3 max-w-20">
+        </div>
+       </div>
+        <div>
+            <img class="md:max-w-130 max-w-80" src="assets/hero-student.png" alt="">
+        </div>
+    </section>
+    <section class="w-[95%] mx-auto">
+          <h2 class="text-3xl font-semibold mb-4 text-center"><span class="text-[#00BCFF]">Let's </span>learn vocabularies</h2>
+          <div id="lessionContainer" class="flex gap-2 justify-center flex-wrap">
+
+          </div>
+         <div class="flex justify-center mt-5">
+            <input id="sInput" class="input" type="text" placeholder="Search words">
+            <button id="sBtn" class="btn btn-primary">Search</button>
+         </div>
+    </section>
+    <section id="wordContainer" class="w-[95%] mx-auto bg-gray-100 p-3 rounded-sm grid grid-col-1 md:grid-cols-3 my-10 ">
+         <div class="bg-gray-100 rounded-sm p-10 m-3 col-span-3">
+            
+               
+                <h2 class="text-3xl text-gray-400 font-semibold bangla text-center mx-auto mb-2">
+                    Select a lesson
+                </h2>
+            
+            
+        </div>
+
+
+        <!-- <div id="detailsContainer">
+            
+        </div> -->
+        <!-- You can open the modal using ID.showModal() method -->
+            <button class="btn" onclick="word_modal.showModal()">open modal</button>
+            
+    </section>
+
+    <dialog id="word_modal" class="modal">
+            <div class="modal-box">
+                <form method="dialog">
+                <button class="btn btn-sm btn-circle btn-ghost absolute right-2 top-2">✕</button>
+                </form>
+                <div id="detailsContainer">
+
+                </div>
+            </div>
+    </dialog>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <p>Paragraph 1</p>
+  <p>Paragraph 2</p>
+
+  <script>
+    // NodeList example
+    const paragraphs = document.querySelectorAll("p");
+
+    // Works with forEach
+    paragraphs.forEach(p => p.style.color = "blue");
+
+    // Add new element to test live update
+    const newP = document.createElement("p");
+    newP.textContent = "Paragraph 3";
+    document.body.appendChild(newP);
+
+    console.log("NodeList length:", paragraphs.length);
+  </script>
+</body>
+</html>

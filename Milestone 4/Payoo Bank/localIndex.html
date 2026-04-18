@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+
+    <!-- Daisy Ui & Tailwind -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+      <!-- font awsome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <style>
+        *{
+            font-family: "Outfit", sans-serif;
+        }
+     </style>
+</head>
+<body class="min-h-screen max-w-md mx-auto mt-20">
+    <form action="">
+       <fieldset class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4">
+            <legend class="fieldset-legend">Page details</legend>
+
+            <label class="label">Title</label>
+            <input id="title" type="text" class="input" placeholder="My awesome page" />
+
+            <label class="label">Slug</label>
+            <input id="slug" type="text" class="input" placeholder="my-awesome-page" />
+
+        
+            <input id="submit" type="submit" class="btn btn-primary" value="Submit" />
+        </fieldset>
+    </form>
+    <section>
+        <h2>Messages</h2>
+    
+    <div id="messages">
+        
+        <div class="p-5 bg-green-100 mx-2 mt-3 max-w-md rounded-xl">
+            <h1>This is for title</h1>
+                <h1>This is for slug</h1>
+        </div>
+    </div>
+    </section>
+    <script src="localIndex.js"></script>
+</body>
+</html>

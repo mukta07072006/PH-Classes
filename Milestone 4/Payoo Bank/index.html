@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+
+    <!-- Daisy Ui & Tailwind -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+      <!-- font awsome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <style>
+        *{
+            font-family: "Outfit", sans-serif;
+        }
+     </style>
+
+</head>
+<body class="min-h-screen max-w-md bg-slate-100 mx-auto">
+    <img src="assets/Logo-full.png" alt="" class="max-w-2xl mx-auto pt-24">
+    <div class="mx-auto pt-20">
+    <form action="">
+            <fieldset class="fieldset bg-white border-base-300 rounded-2xl w-xs mx-auto border p-7">
+    
+      <label class="label font-bold text-black mt-2 text-[16px]">Mobile Number</label>
+      <input type="mobile" id="num-input" maxlength="11" minlength="11" class="input rounded-full bg-base-200" placeholder="Enter 11 digit mobile number" />
+    
+      <label class="label font-bold text-black mt-4 text-[16px] ">4 digit pin</label>
+      <input type="pin" maxlength="4" id="pin-input" minlength="4" class="input rounded-full bg-base-200" placeholder="4 digit phone" />
+    
+      <button id="btn-login" class="btn btn-primary rounded-full mt-4">Login</button>
+    </fieldset>
+        </form>
+    </div>
+    <script src="Javascript/script.js"></script>
+</body>
+</html>
